@@ -28,3 +28,9 @@ Start a local development server.
 npm run dev
 ```
 
+When you want to make sure no regression is introduced, run the e2e-tests.
+
+```
+npm run test
+```
+
