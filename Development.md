@@ -34,3 +34,18 @@ When you want to make sure no regression is introduced, run the e2e-tests.
 npm run test
 ```
 
+# Testing
+
+## E2E development
+
+You can run the e2e-test against your local data. You simply need the dev-server up and running to act as API.
+
+```
+npm run dev
+```
+
+Then spawn a new terminal and run the tests with the endpoints in the `.env` pointing to localhost:
+
+```
+npm test
+```
