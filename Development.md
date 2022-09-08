@@ -36,7 +36,7 @@ npm run gen:fakes
 Create the file containing all Node.js-licenses, which is consumed in `/about`.
 
 ```sh
-nom run gen:dep
+npm run gen:dep
 ```
 
 Start a local development server.
